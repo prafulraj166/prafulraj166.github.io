@@ -1,15 +1,15 @@
 # Site settings
-title: Ashutosh Shukla
-email: ashutosh.shukla@utexas.edu
+title: Praful Raj
+email: rajpraful166@gmail.com
 
 # This description goes at the bottom of the webpage
 description: >-
-  Ashutosh Shukla, PhD
+  Praful Raj
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://ashutoshshuklaUT.github.io" # Replace username with your GitHub username
-twitter_username: A_RShukla
-github_username:  ashutoshshuklaUT
-linkedin_username: ashutosh-ut-phd
+url: "https://prafulraj166.github.io" # Replace username with your GitHub username
+twitter_username: rajpraful1661
+github_username: prafulraj166
+linkedin_username: prafulraj
 
 # Build settings
 markdown: kramdown
